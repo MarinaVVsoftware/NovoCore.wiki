@@ -2,21 +2,19 @@
 ```
 GET: /api/marina/quotations/ -> redirige a /api/quotations/active
 GET: /api/marina/quotations/:group
-        - group = active, deleted, draft, canceled
 GET: /api/marina/quotations/:id
 POST: /api/marina/quotations/
 PATCH: /api/marina/quotations/:id/
-PATCH: /api/marina/quotations/:id/<action>
-	- <draft> crear borrador
-	- <formal> convertir a cotización real 
-	- <accept> aceptar
-	- <validate> validar
-	- <pay> pagar servicio
-	- <pay-moratorium> pagar cargo moratorio
-	- <add-moratorium> crear cargo moratorio
-	- <cancel> cancelar
-	- <delete> eliminar
-	- <arrive> llegó el barco (arrived)
+PATCH: /api/marina/quotations/:id/draft/
+PATCH: /api/marina/quotations/:id/formal/
+PATCH: /api/marina/quotations/:id/accept/
+PATCH: /api/marina/quotations/:id/validate/
+PATCH: /api/marina/quotations/:id/pay/
+PATCH: /api/marina/quotations/:id/pay-moratorium/
+PATCH: /api/marina/quotations/:id/add-moratorium/
+PATCH: /api/marina/quotations/:id/cancel/
+PATCH: /api/marina/quotations/:id/delete/
+PATCH: /api/marina/quotations/:id/arrive/
 ```
 
 ## Marina Quotation Status Types
