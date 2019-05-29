@@ -1,5 +1,4 @@
 ## Marina Quotations
-
 ```
 GET: /api/marina/quotations/
 GET: /api/marina/quotations/:group
@@ -19,9 +18,31 @@ PATCH: /api/marina/quotations/:id/<action>
 	- <arrive> llegó el barco (arrived)
 ```
 
+## Marina Quotation Status Types
+```
+GET: /api/marina/quotation-status/
+```
+
+## Marina Mooring Rates
+```
+GET: /api/marina/mooring-rates/
+POST: /api/marina/mooring-rates/:type
+PUT: /api/marina/mooring-rates/:type/:id
+DELETE: /api/marina/mooring-rates/:type:/id
+```
+
+## Marina Mooring Rate Types
+```
+GET: /api/marina/mooring-rate-types/
+```
+
 ## Marina Quotations Services
 ```
 GET: /api/marina/quotation-services/
 POST: /api/marina/quotation-services/
+```
 
+## Marina Service Types
+```
+GET: /api/marina/marina-services/
 ```
