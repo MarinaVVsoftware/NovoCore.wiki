@@ -1,7 +1,8 @@
 ## Marina Quotations
 ```
-GET: /api/marina/quotations/
+GET: /api/marina/quotations/ -> redirige a /api/quotations/active
 GET: /api/marina/quotations/:group
+        - group = active, deleted, draft, canceled
 GET: /api/marina/quotations/:id
 POST: /api/marina/quotations/
 PATCH: /api/marina/quotations/:id/
