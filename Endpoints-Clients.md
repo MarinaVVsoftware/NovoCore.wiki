@@ -37,7 +37,6 @@ DELETE: /api/clients/:id/social-reason/:id
 ```
 GET: /api/clients/:id/electronic-wallet/
 POST: /api/clients/:id/electronic-wallet/
-	- crea un "historic"
 ```
 
 ## Electronic Wallet Historic
