@@ -4,7 +4,7 @@ Lista de Endpoints de NovoCore.
 
 ✔️ Programado     
 💯 Testeado     
-🔌 Deployeado     
+🔌 En producción     
 
 ## Endpoints
 
