@@ -8,9 +8,14 @@ DELETE: /api/clients/:id/boats/:name ✔️ 💯
 
 ## Boat Documents
 ```
-GET: /api/clients/:id/boats/:name/boat-documents/
-PUT: /api/clients/:id/boats/:name/boat-documents/
-PUT: /api/clients/:id/boats/:name/boat-documents/:type
+GET: /api/clients/:id/boats/:name/boat-documents/ ✔️ 💯
+PUT: /api/clients/:id/boats/:name/boat-documents/ ✔️ 💯
+PUT: /api/clients/:id/boats/:name/boat-documents/:type ✔️ 💯
+```
+
+## Boat Documents Types
+```
+GET: /api/boats/boat-document-types/ ✔️ 💯
 ```
 
 ## Engines
