@@ -33,9 +33,9 @@ GET: /api/boats/cable-types/ ✔️ 💯
 
 ## Captains
 ```
-GET: /api/clients/:id/boats/:name/captain
-PUT: /api/clients/:id/boats/:name/captain
-DELETE: /api/clients/:id/boats/:name/captain
+GET: /api/clients/:id/boats/:name/captain ✔️ 💯
+PUT: /api/clients/:id/boats/:name/captain ✔️ 💯
+DELETE: /api/clients/:id/boats/:name/captain ✔️ 💯
 ```
 
 ## Engines
