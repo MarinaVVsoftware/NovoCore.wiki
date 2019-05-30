@@ -18,6 +18,14 @@ PUT: /api/clients/:id/boats/:name/boat-documents/:type ✔️ 💯
 GET: /api/boats/boat-document-types/ ✔️ 💯
 ```
 
+## Boat Electricity
+```
+GET: /api/clients/:id/boats/:name/boat-electricity ✔️ 💯
+POST: /api/clients/:id/boats/:name/boat-electricity ✔️ 💯
+PUT: /api/clients/:id/boats/:name/boat-electricity/:id ✔️ 💯
+DELETE: /api/clients/:id/boats/:name/boat-electricity/:id ✔️ 💯
+```
+
 ## Engines
 ```
 GET: /api/clients/:id/boats/:name/engines
@@ -38,12 +46,4 @@ DELETE: /api/clients/:id/boats/:name/captain
 GET: /api/clients/:id/boats/:name/responsable
 PUT: /api/clients/:id/boats/:name/responsable
 DELETE: /api/clients/:id/boats/:name/responsable
-```
-
-## Boat Electricity
-```
-GET: /api/clients/:id/boats/:name/boat-electricity
-POST: /api/clients/:id/boats/:name/boat-electricity (creacion)
-PUT: /api/clients/:id/boats/:name/boat-electricity/:id (modificacion)
-DELETE: /api/clients/:id/boats/:name/boat-electricity/:id
 ```
