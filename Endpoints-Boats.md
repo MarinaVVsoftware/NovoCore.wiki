@@ -1,8 +1,9 @@
 ## Boats
 ```
 GET: /api/clients/:id/boats/ ✔️ 💯
-PUT: /api/clients/:id/boats/:name
-DELETE: /api/clients/:id/boats/:name
+PUT: /api/clients/:id/boats/:name ✔️ 💯
+PATCH: /api/clients/:id/boats/:name ✔️ 💯
+DELETE: /api/clients/:id/boats/:name ✔️ 💯
 ```
 
 ## Boat Documents
