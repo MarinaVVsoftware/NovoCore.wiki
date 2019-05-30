@@ -1,6 +1,6 @@
 ## Boats
 ```
-GET: /api/clients/:id/boats/
+GET: /api/clients/:id/boats/ ✔️ 💯
 PUT: /api/clients/:id/boats/:name
 DELETE: /api/clients/:id/boats/:name
 ```
