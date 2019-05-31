@@ -40,17 +40,17 @@ DELETE: /api/clients/:id/boats/:name/captain ✔️ 💯
 
 ## Engines
 ```
-GET: /api/clients/:id/boats/:name/engines
-POST: /api/clients/:id/boats/:name/engine
-PUT: /api/clients/:id/boats/:name/engines/:engineid
-DELETE: /api/clients/:id/boats/:name/engines/:engineid
+GET: /api/clients/:id/boats/:name/engines ✔️ 💯
+POST: /api/clients/:id/boats/:name/engine ✔️ 💯
+PUT: /api/clients/:id/boats/:name/engines/:engineid ✔️ 💯
+DELETE: /api/clients/:id/boats/:name/engines/:engineid ✔️ 💯
 ```
 
 ## Responsible
 ```
-GET: /api/clients/:id/boats/:name/responsable
-PUT: /api/clients/:id/boats/:name/responsable
-DELETE: /api/clients/:id/boats/:name/responsable
+GET: /api/clients/:id/boats/:name/responsable ✔️ 💯
+PUT: /api/clients/:id/boats/:name/responsable ✔️ 💯
+DELETE: /api/clients/:id/boats/:name/responsable ✔️ 💯
 ```
 
 ## Socket Types
