@@ -42,8 +42,8 @@ DELETE: /api/clients/:id/boats/:name/captain ✔️ 💯
 ```
 GET: /api/clients/:id/boats/:name/engines
 POST: /api/clients/:id/boats/:name/engine
-PUT: /api/clients/:id/boats/:name/engines/:id
-DELETE: /api/clients/:id/boats/:name/engines/:id
+PUT: /api/clients/:id/boats/:name/engines/:engineid
+DELETE: /api/clients/:id/boats/:name/engines/:engineid
 ```
 
 ## Responsible
