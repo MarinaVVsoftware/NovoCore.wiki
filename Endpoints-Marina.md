@@ -16,6 +16,10 @@ PATCH: /api/marina/quotations/:id/cancel/
 PATCH: /api/marina/quotations/:id/delete/
 PATCH: /api/marina/quotations/:id/arrive/
 ```
+## Marina Quotation Timeline
+```
+GET: /api/marina/quotations/:id/timeline/
+```
 
 ## Marina Quotation Status Types
 ```
