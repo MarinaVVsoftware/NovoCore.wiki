@@ -2,7 +2,7 @@
 ```
 GET: /api/clients/:id/boats/:name/boat-documents/ ✔️ 💯
 PUT: /api/clients/:id/boats/:name/boat-documents/ ✔️ 💯
-PUT: /api/clients/:id/boats/:name/boat-documents/:type ✔️ 💯
+PUT: /api/clients/:id/boats/:name/boat-documents/:typeid ✔️ 💯
 ```
 
 ## Boat Documents Types
