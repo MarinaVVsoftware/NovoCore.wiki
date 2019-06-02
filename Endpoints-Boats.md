@@ -14,8 +14,8 @@ GET: /api/boats/boat-document-types/ ✔️ 💯
 ```
 GET: /api/clients/:id/boats/:name/boat-electricity ✔️ 💯
 POST: /api/clients/:id/boats/:name/boat-electricity ✔️ 💯
-PUT: /api/clients/:id/boats/:name/boat-electricity/:id ✔️ 💯
-DELETE: /api/clients/:id/boats/:name/boat-electricity/:id ✔️ 💯
+PUT: /api/clients/:id/boats/:name/boat-electricity/:electricityid ✔️ 💯
+DELETE: /api/clients/:id/boats/:name/boat-electricity/:electricityid ✔️ 💯
 ```
 
 ## Boats
