@@ -2,7 +2,7 @@
 ```
 GET: /api/marina/quotations/ -> redirige a /api/quotations/active ✔️ 
 GET: /api/marina/quotations/:group ✔️ 
-GET: /api/marina/quotations/:id
+GET: /api/marina/quotations/:id ✔️
 POST: /api/marina/quotations/
 PATCH: /api/marina/quotations/:id/
 PATCH: /api/marina/quotations/:id/draft/
