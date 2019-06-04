@@ -7,6 +7,7 @@ POST: /api/marina/quotations/✔️ 💯
 PATCH: /api/marina/quotations/:id/sent/
 PATCH: /api/marina/quotations/:id/accept/
 PATCH: /api/marina/quotations/:id/validate/
+PATCH: /api/marina/quotations/:id/decline/
 PATCH: /api/marina/quotations/:id/pay/
 PATCH: /api/marina/quotations/:id/pay-moratorium/
 PATCH: /api/marina/quotations/:id/add-moratorium/
