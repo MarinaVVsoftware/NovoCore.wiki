@@ -62,3 +62,32 @@ GET: /api/slips/
 ```
 GET: /api/slip-types/
 ```
+
+## LÓGICA DE ESTATUS Y GRUPOS DE LAS COTIZACIONES
+-----
+
+### Grupos
+
+- Active [todas + las bloqueadas]
+- Draft [1]
+- Cancelled [10, 5]
+- Deleted [12, 13]
+- Finished [9]
+- Inactive [11]
+
+### Estatus
+
+1. Borrador
+2. Enviado
+3. Aceptado
+4. Validado
+5. Declinado
+6. Sin pagos
+7. Pago Parcial
+8. Pagada
+9. Terminada
+10. Cancelada
+11. Eliminada
+12. Inactiva
+13. Caducada
+14. Bloqueado
