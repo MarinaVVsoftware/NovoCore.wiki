@@ -4,7 +4,7 @@ GET: /api/marina/quotations/ -> redirige a /api/quotations/active ✔️ 💯
 GET: /api/marina/quotations/:group ✔️ 💯
 GET: /api/marina/quotations/:id ✔️ 💯
 POST: /api/marina/quotations/✔️ 💯
-PATCH: /api/marina/quotations/:id/sent/
+PATCH: /api/marina/quotations/:id/sent/ ✔️ 💯 (Falta las plantillas del lado del front)
 PATCH: /api/marina/quotations/:id/accept/
 PATCH: /api/marina/quotations/:id/validate/
 PATCH: /api/marina/quotations/:id/decline/
