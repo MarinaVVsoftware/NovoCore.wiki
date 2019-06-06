@@ -1,9 +1,9 @@
 ## Users
 ```
 GET: /api/users/
-GET: /api/users/:id
-PUT: /api/users/:id
-DELETE: /api/users/:id
+GET: /api/users/:name
+PUT: /api/users/:name
+DELETE: /api/users/:name
 ```
 
 ## Status
@@ -13,10 +13,10 @@ GET: /api/users/status/
 
 ## Incidents
 ```
-GET: /api/users/:id/incidents/
-POST: /api/users/:id/incidents/
-PUT: /api/users/:id/incidents/:id
-DELETE /api/users/:id/incidents/:id
+GET: /api/users/:name/incidents/
+POST: /api/users/:name/incidents/
+PUT: /api/users/:name/incidents/:id
+DELETE /api/users/:name/incidents/:id
 ```
 
 ## Incident Types
@@ -27,6 +27,6 @@ GET: /api/users/incident-types/
 ## Roles
 ```
 GET: /api/users/roles/
-PUT: /api/users/roles/:id
-DELETE: /api/users/roles/:id
+PUT: /api/users/roles/:name
+DELETE: /api/users/roles/:name
 ```
