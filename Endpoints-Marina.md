@@ -4,16 +4,20 @@ GET: /api/marina/quotations/ -> redirige a /api/quotations/active ✔️ 💯
 GET: /api/marina/quotations/:group ✔️ 💯
 GET: /api/marina/quotations/:id ✔️ 💯
 POST: /api/marina/quotations/✔️ 💯
+    - crear una cotización 100% nueva
+    - recotizar a partir de una existente
+    - crear automáticamente una nueva a partir de otra
 PATCH: /api/marina/quotations/:id/sent/ ✔️ 💯 (Falta las plantillas del lado del front)
 PATCH: /api/marina/quotations/:id/accept/
 PATCH: /api/marina/quotations/:id/validate/
 PATCH: /api/marina/quotations/:id/decline/
 PATCH: /api/marina/quotations/:id/pay/
-PATCH: /api/marina/quotations/:id/pay-moratorium/
 PATCH: /api/marina/quotations/:id/add-moratorium/
+PATCH: /api/marina/quotations/:id/suspend/
 PATCH: /api/marina/quotations/:id/cancel/
 PATCH: /api/marina/quotations/:id/delete/
 PATCH: /api/marina/quotations/:id/arrive/
+PATCH: /api/marina/quotations/:id/arrival-date/
 ```
 
 ## Marina Quotation Status Types
@@ -68,12 +72,11 @@ GET: /api/slip-types/
 
 ### Grupos
 
-- Active [todas + las bloqueadas]
 - Draft [1]
-- Cancelled [10, 5]
-- Deleted [12, 13]
-- Finished [9]
-- Inactive [11]
+- Active [2, 3, 4, 6, 7, 8, 9 ,10]
+- Finished [11]
+- Cancelled [5, 12, 13]
+- Deleted [14]
 
 ### Estatus
 
@@ -84,10 +87,10 @@ GET: /api/slip-types/
 5. Declinado
 6. Sin pagos
 7. Pago Parcial
-8. Pagada
-9. Terminada
-10. Cancelada
-11. Eliminada
-12. Inactiva
-13. Caducada
-14. Bloqueado
+8. Cargo Moratorio
+9. Suspensión
+10. Pagado
+11. Terminado
+12. Cancelado
+13. Caducado
+14. Eliminado
