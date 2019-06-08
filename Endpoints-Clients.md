@@ -5,7 +5,7 @@ GET: /api/clients/:id/
 	- obtiene todo su desmadrito
 POST: /api/clients/
 PUT: /api/clients/:id/
-DELETE: /api/clients/:id
+DELETE: /api/clients/:id/
 	- elim el cliente
 	- elim sus cuentas bancarias
 	- elim sus razones sociales
