@@ -17,6 +17,9 @@ PATCH: /api/marina/quotations/:id/suspend/
 PATCH: /api/marina/quotations/:id/cancel/
 PATCH: /api/marina/quotations/:id/delete/
 PATCH: /api/marina/quotations/:id/arrive/
+    - Algoritmo de ajuste de fechas y ocupación de slips.
+    - Caso cotizaciones mensuales: Recalculo de fechas y ocupación de slips, y si pierde una cotización en el reajuste, la 
+      elimina.
 PATCH: /api/marina/quotations/:id/arrival-date/
 ```
 
