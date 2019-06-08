@@ -16,17 +16,15 @@ DELETE: /api/clients/:id
 ## Bank Account
 ```
 GET: /api/clients/:id/bank-account/
-POST: /api/clients/:id/bank-account/
-PUT: /api/clients/:id/bank-account/:id
-DELETE: /api/clients/:id/bank-account/:id
+PUT: /api/clients/:id/bank-account/:number
+DELETE: /api/clients/:id/bank-account/:number
 ```
 
 ## Social Reason
 ```
 GET: /api/clients/:id/social-reason/
-POST: /api/clients/:id/social-reason/
-PUT: /api/clients/:id/social-reason/:id
-DELETE: /api/clients/:id/social-reason/:id
+PUT: /api/clients/:id/social-reason/:rfc
+DELETE: /api/clients/:id/social-reason/:rfc
 ```
 
 ## Electronic Wallet
