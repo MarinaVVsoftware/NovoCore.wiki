@@ -3,12 +3,8 @@
 GET: /api/clients/
 GET: /api/clients/:id/
 	- obtiene todo su desmadrito
+POST: /api/clients/
 PUT: /api/clients/:id/
-	- crea el cliente
-	- crea sus cuentas bancarias
-	- crea sus razones sociales
-	- crea su firma electrónica
-	- crea su cartera electrónica
 DELETE: /api/clients/:id
 	- elim el cliente
 	- elim sus cuentas bancarias
