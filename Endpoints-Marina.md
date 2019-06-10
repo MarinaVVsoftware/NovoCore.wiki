@@ -3,6 +3,9 @@
 GET: /api/marina/quotations/ -> redirige a /api/quotations/active ✔️ 💯
 GET: /api/marina/quotations/:group ✔️ 💯
 GET: /api/marina/quotations/:id ✔️ 💯
+    - trae la cotización de electricidad adjunta
+    - trae las notificaciones del barco
+    - trae su ocupación de slips si tiene
 POST: /api/marina/quotations/✔️ 💯
     - crear una cotización 100% nueva
     - recotizar a partir de una existente
@@ -54,20 +57,25 @@ GET: /api/marina/marina-services/
 
 ##  Slips Occupation
 ```
-GET: /api/slips-occupation/
-POST: /api/slips-occupation/
-PUT: /api/slips-occupation/:id
-DELETE: /api/slips-occupation/:id
+GET: /api/marina/slip-occupation/
+GET: /api/marina/slips-occupation/:quotation
+POST: /api/marina/slips-occupation/
+PUT: /api/marina/slips-occupation/:quotation
 ```
 
 ## Slips
 ```
-GET: /api/slips/
+GET: /api/marina/slips/
 ```
 
 ## Slip Types
 ```
-GET: /api/slip-types/
+GET: /api/marina/slip-types/
+```
+
+## Slip Types
+```
+GET: /api/marina/slip-types/
 ```
 
 ## LÓGICA DE ESTATUS Y GRUPOS DE LAS COTIZACIONES
