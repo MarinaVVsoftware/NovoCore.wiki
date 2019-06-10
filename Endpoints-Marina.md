@@ -6,6 +6,7 @@ GET: /api/marina/quotations/:id ✔️ 💯
     - trae la cotización de electricidad adjunta
     - trae las notificaciones del barco
     - trae su ocupación de slips si tiene
+    - trae su timeline
 POST: /api/marina/quotations/✔️ 💯
     - crear una cotización 100% nueva
     - recotizar a partir de una existente
@@ -73,9 +74,14 @@ GET: /api/marina/slips/
 GET: /api/marina/slip-types/
 ```
 
-## Slip Types
+## Marina Quotation Timeline
 ```
-GET: /api/marina/slip-types/
+GET: /api/marina/quotations/:id/timeline/
+```
+
+## Marina Quotation Timeline Types
+```
+GET: /api/marina/timeline-types/
 ```
 
 ## LÓGICA DE ESTATUS Y GRUPOS DE LAS COTIZACIONES
