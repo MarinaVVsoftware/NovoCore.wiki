@@ -58,7 +58,7 @@ GET: /api/marina/marina-services/
 
 ##  Slips Occupation
 ```
-GET: /api/marina/slip-occupation/
+GET: /api/marina/slips-occupation/
 GET: /api/marina/slips-occupation/:quotation
 POST: /api/marina/slips-occupation/
 PUT: /api/marina/slips-occupation/:quotation
