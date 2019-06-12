@@ -14,6 +14,8 @@ POST: /api/marina/quotations/✔️ 💯
 PATCH: /api/marina/quotations/:id/sent/ ✔️ 💯 (Falta las plantillas del lado del front)
 PATCH: /api/marina/quotations/:id/accept/
 PATCH: /api/marina/quotations/:id/validate/
+    - calcula la ocupación de slips
+    - inserta el marina_quotation_debt y su relacion en su tabla de relaciones.
 PATCH: /api/marina/quotations/:id/decline/
 PATCH: /api/marina/quotations/:id/pay/
 PATCH: /api/marina/quotations/:id/add-moratorium/
