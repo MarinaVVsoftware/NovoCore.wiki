@@ -1,3 +1,7 @@
+Ubicación en la repo de la documentación en Insomnia:
+> https://github.com/MarinaVVsoftware/NovoCore/blob/master/docs/API%20Testing/Novocore-Marina.json
+
+
 ## Marina Quotations
 ```
 GET: /api/marina/quotations/ -> redirige a /api/quotations/active ✔️ 💯
