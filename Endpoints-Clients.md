@@ -1,3 +1,6 @@
+Ubicación en la repo de la documentación en Insomnia:
+> https://github.com/MarinaVVsoftware/NovoCore/blob/master/docs/API%20Testing/Novocore-Clients.json
+
 ## Clients
 ```
 GET: /api/clients/
