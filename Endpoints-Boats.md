@@ -1,3 +1,6 @@
+Ubicación en la repo de la documentación en Insomnia:
+> https://github.com/MarinaVVsoftware/NovoCore/blob/master/docs/API%20Testing/Novocore-Boats.json
+
 ## Boat Documents
 ```
 GET: /api/clients/:id/boats/:name/boat-documents/ ✔️💯
