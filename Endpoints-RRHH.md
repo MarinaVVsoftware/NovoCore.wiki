@@ -33,3 +33,8 @@ GET: /api/users/roles/
 PUT: /api/users/roles/:name
 DELETE: /api/users/roles/:name
 ```
+
+## Ranks
+```
+GET: /api/users/ranks/
+```
