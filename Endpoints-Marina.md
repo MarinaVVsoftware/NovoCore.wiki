@@ -6,8 +6,8 @@ Ubicación en la repo de la documentación en Insomnia:
 ```
 GET: /api/marina/quotations/ -> redirige a /api/quotations/active ✔️ 💯
 GET: /api/marina/quotations/:group ✔️ 💯
-GET: /api/marina/quotations/:id ✔️ 💯
-    - trae la cotización de electricidad adjunta
+GET: /api/marina/quotations/:id
+    - trae la cotización de electricidad adjunta  ✔️💯
     - trae las notificaciones del barco
     - trae su ocupación de slips si tiene
     - trae su timeline
@@ -18,7 +18,7 @@ POST: /api/marina/quotations/✔️ 💯
 PATCH: /api/marina/quotations/:id/sent/ ✔️ 💯 (Falta las plantillas del lado del front)
 PATCH: /api/marina/quotations/:id/accept/
 PATCH: /api/marina/quotations/:id/validate/
-    - calcula la ocupación de slips
+    - calcula la ocupación de slips  ✔️💯
     - inserta el marina_quotation_debt y su relacion en su tabla de relaciones.
 PATCH: /api/marina/quotations/:id/decline/
 PATCH: /api/marina/quotations/:id/pay/
@@ -72,22 +72,22 @@ PUT: /api/marina/slips-occupation/:quotation
 
 ## Slips
 ```
-GET: /api/marina/slips/
+GET: /api/marina/slips/  ✔️💯
 ```
 
 ## Slip Types
 ```
-GET: /api/marina/slip-types/
+GET: /api/marina/slip-types/  ✔️💯
 ```
 
 ## Marina Quotation Timeline
 ```
-GET: /api/marina/quotations/:id/timeline/
+GET: /api/marina/quotations/:id/timeline/  ✔️💯
 ```
 
 ## Marina Quotation Timeline Types
 ```
-GET: /api/marina/timeline-types/
+GET: /api/marina/timeline-types/  ✔️💯
 ```
 
 ## LÓGICA DE ESTATUS Y GRUPOS DE LAS COTIZACIONES
