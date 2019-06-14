@@ -90,6 +90,27 @@ GET: /api/marina/quotations/:id/timeline/  ✔️💯
 GET: /api/marina/timeline-types/  ✔️💯
 ```
 
+## Notifications
+```
+GET: /api/marina/notifications/
+GET: /api/marina/notifications/:quotation
+PUT: /api/marina/notifications/:quotation
+DELETE: /api/marina/notifications/:quotation
+```
+
+## Notification Types
+```
+GET: /api/marina/notification-types/
+```
+
+
+## Notification Status
+```
+GET: /api/marina/notifications-status/
+```
+
+
+
 ## LÓGICA DE ESTATUS Y GRUPOS DE LAS COTIZACIONES
 -----
 
