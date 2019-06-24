@@ -14,11 +14,6 @@ DELETE: /api/clients/:id/
 	- elim sus razones sociales
 	- elim su firma electrónica
 	- elim su cartera electrónica
-
-GET: /api/clients/:id/account-statement/
-        - obtiene la relación de pagos y deudas
-        - calcula las deudas actuales del cliente
-        - calcula las fechas de pagos y cargos moratorios del cliente
 ```
 
 ## Bank Account
