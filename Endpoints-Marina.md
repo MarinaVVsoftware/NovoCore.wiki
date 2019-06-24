@@ -15,7 +15,7 @@ POST: /api/marina/quotations/✔️ 💯
     - crear una cotización 100% nueva
     - recotizar a partir de una existente
     - crear automáticamente una nueva a partir de otra
-PATCH: /api/marina/quotations/:id/sent/ ✔️ 💯 (Falta las plantillas del lado del front)
+PATCH: /api/marina/quotations/:id/send/ ✔️ 💯 (Falta las plantillas del lado del front)
 PATCH: /api/marina/quotations/:id/accept/
 PATCH: /api/marina/quotations/:id/validate/
     - calcula la ocupación de slips  ✔️💯
