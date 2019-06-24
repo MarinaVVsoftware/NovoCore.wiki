@@ -4,8 +4,8 @@ Ubicación en la repo de la documentación en Insomnia:
 
 ## Marina Quotations
 ```
-GET: /api/marina/quotations/ -> redirige a /api/quotations/active ✔️ 💯
-GET: /api/marina/quotations/:group ✔️ 💯
+GET: /api/marina/quotations/ -> redirige a /api/quotations/?filterBy=active ✔️ 💯
+GET: /api/marina/quotations/?filterBy=[group] ✔️ 💯
 GET: /api/marina/quotations/:id
 POST: /api/marina/quotations/✔️ 💯
 PATCH: /api/marina/quotations/:id/send/
