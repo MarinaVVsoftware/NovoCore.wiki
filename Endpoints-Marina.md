@@ -7,19 +7,10 @@ Ubicación en la repo de la documentación en Insomnia:
 GET: /api/marina/quotations/ -> redirige a /api/quotations/active ✔️ 💯
 GET: /api/marina/quotations/:group ✔️ 💯
 GET: /api/marina/quotations/:id
-    - trae la cotización de electricidad adjunta  ✔️💯
-    - trae las notificaciones del barco
-    - trae su ocupación de slips si tiene
-    - trae su timeline
 POST: /api/marina/quotations/✔️ 💯
-    - crear una cotización 100% nueva
-    - recotizar a partir de una existente
-    - crear automáticamente una nueva a partir de otra
-PATCH: /api/marina/quotations/:id/send/ ✔️ 💯 (Falta las plantillas del lado del front)
+PATCH: /api/marina/quotations/:id/send/
 PATCH: /api/marina/quotations/:id/accept/
 PATCH: /api/marina/quotations/:id/validate/
-    - calcula la ocupación de slips  ✔️💯
-    - inserta el marina_quotation_debt y su relacion en su tabla de relaciones.
 PATCH: /api/marina/quotations/:id/decline/
 PATCH: /api/marina/quotations/:id/pay/
 PATCH: /api/marina/quotations/:id/add-moratorium/
@@ -27,9 +18,6 @@ PATCH: /api/marina/quotations/:id/suspend/
 PATCH: /api/marina/quotations/:id/cancel/
 PATCH: /api/marina/quotations/:id/delete/
 PATCH: /api/marina/quotations/:id/arrive/
-    - Algoritmo de ajuste de fechas y ocupación de slips.
-    - Caso cotizaciones mensuales: Recalculo de fechas y ocupación de slips, y si pierde una cotización en el reajuste, la 
-      elimina.
 PATCH: /api/marina/quotations/:id/arrival-date/
 ```
 
