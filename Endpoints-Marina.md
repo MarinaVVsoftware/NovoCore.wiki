@@ -15,6 +15,7 @@ PATCH: /api/marina/quotations/:id/decline/
 PATCH: /api/marina/quotations/:id/pay/
 PATCH: /api/marina/quotations/:id/add-moratorium/
 PATCH: /api/marina/quotations/:id/suspend/
+GET: /api/marina/quotations/:id/cancel/
 PATCH: /api/marina/quotations/:id/cancel/
 PATCH: /api/marina/quotations/:id/delete/
 PATCH: /api/marina/quotations/:id/arrive/
