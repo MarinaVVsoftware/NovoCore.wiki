@@ -34,6 +34,7 @@ DELETE: /api/clients/:id/social-reasons/:rfc
 ```
 GET: /api/clients/:id/electronic-wallet/
 POST: /api/clients/:id/electronic-wallet/
+PATCH: /api/clients/:id/electronic-wallet/marina
 ```
 
 ## Electronic Wallet Historic
