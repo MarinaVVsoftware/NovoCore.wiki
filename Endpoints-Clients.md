@@ -33,7 +33,6 @@ DELETE: /api/clients/:id/social-reasons/:rfc
 ## Electronic Wallet
 ```
 GET: /api/clients/:id/electronic-wallet/
-POST: /api/clients/:id/electronic-wallet/
 PATCH: /api/clients/:id/electronic-wallet/marina
 ```
 
