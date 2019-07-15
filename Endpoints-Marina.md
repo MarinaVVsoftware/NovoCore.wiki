@@ -84,7 +84,8 @@ GET: /api/marina/timeline-types/  ✔️💯
 ```
 GET: /api/marina/notifications/
 GET: /api/marina/notifications/:quotation
-PUT: /api/marina/notifications/:quotation
+POST: /api/marina/notifications/:quotation/
+PATCH: /api/marina/notifications/:quotation/:notification
 DELETE: /api/marina/notifications/:quotation
 ```
 
