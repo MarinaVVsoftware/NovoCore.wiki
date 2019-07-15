@@ -72,6 +72,7 @@ GET: /api/marina/slip-types/  ✔️💯
 ## Marina Quotation Timeline
 ```
 GET: /api/marina/quotations/:id/timeline/  ✔️💯
+POST: /api/marina/quotations/:id/timeline/  ✔️💯
 ```
 
 ## Marina Quotation Timeline Types
