@@ -22,7 +22,7 @@ PATCH: /api/marina/quotations/:id/arrive/
 PATCH: /api/marina/quotations/:id/arrival-date/
 ```
 
-## Marina Quotation Status Types
+## Marina Quotation Status
 ```
 GET: /api/marina/quotation-status/
 ```
