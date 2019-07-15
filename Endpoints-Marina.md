@@ -27,7 +27,7 @@ PATCH: /api/marina/quotations/:id/arrival-date/
 GET: /api/marina/quotation-status/
 ```
 
-## Marina Mooring Rates
+## Marina Mooring Tariff
 ```
 GET: /api/marina/mooring-rates/
 POST: /api/marina/mooring-rates/:type
@@ -35,18 +35,18 @@ PUT: /api/marina/mooring-rates/:type/:id
 DELETE: /api/marina/mooring-rates/:type:/id
 ```
 
-## Marina Mooring Rate Types
+## Marina Mooring Tariff Types
 ```
 GET: /api/marina/mooring-rate-types/
 ```
 
-## Marina Quotations Services
+## Marina Quotation Services
 ```
 GET: /api/marina/quotation-services/
 POST: /api/marina/quotation-services/
 ```
 
-## Marina Service Types
+## Marina Quotation Service Types
 ```
 GET: /api/marina/marina-services/
 ```
