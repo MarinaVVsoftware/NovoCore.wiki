@@ -17,6 +17,7 @@ GET: /api/clients/:id/marina-payment-quotation-services/
 GET: /api/marina/marina-quotation-debts/
 GET: /api/clients/:id/marina-quotation-debts/
 GET: /api/clients/:id/boats/:name/marina-quotation-debts/
+GET: /api/marina/quotations/:id/marina-quotation-debts/
 ```
 
 ## Marina Payment Moratorium Charges
@@ -24,4 +25,5 @@ GET: /api/clients/:id/boats/:name/marina-quotation-debts/
 GET: /api/marina/marina-moratorium-charges/
 GET: /api/clients/:id/marina-moratorium-charges/
 GET: /api/clients/:id/boats/:name/marina-moratorium-charges/
+GET: /api/marina/quotations/:id/marina-moratorium-charges/
 ```
