@@ -48,7 +48,7 @@ POST: /api/marina/quotation-services/
 
 ## Marina Quotation Service Types
 ```
-GET: /api/marina/marina-services/
+GET: /api/marina/quotation-service-types/
 ```
 
 ##  Slips Occupation
