@@ -86,7 +86,7 @@ GET: /api/marina/notifications/
 GET: /api/marina/notifications/:quotation
 POST: /api/marina/notifications/:quotation/
 PATCH: /api/marina/notifications/:quotation/:notification
-DELETE: /api/marina/notifications/:quotation
+DELETE: /api/marina/notifications/:quotation/:notification
 ```
 
 ## Notification Types
